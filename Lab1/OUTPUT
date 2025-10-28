@@ -1,0 +1,18 @@
+Author: Le Hong Phuc (Phillip)
+
+Compile Step:
+$ javac lab1.java
+
+Run Step:
+$ java lab1
+
+Program Output:
+1 2 3 4 5 
+1.1 2.2 3.3 4.4
+H E L L O 
+once upon a time
+max Integer is: 5
+max Double is: 4.4
+max Character is: O
+max String is: upon
+O
